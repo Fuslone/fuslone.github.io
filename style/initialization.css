@@ -13,6 +13,14 @@
     src: url(../font/NotoSerifJP-VariableFont_wght.ttf);
 }
 
+html {
+    scrollbar-width: none;
+}
+
+html::-webkit-scrollbar {
+    display: none;
+}
+
 body {
     margin: 0;
     font-family: Inter, NotoSerifSC, NotoSerifJP, cursive, serif, sans-serif;
