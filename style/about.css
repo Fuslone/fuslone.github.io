@@ -18,12 +18,16 @@ article {
     border-radius: 1em;
     border: 1px solid black;
 
+    h3{
+        text-align: center;
+    }
+
     p {
         margin: 10px;
     }
 }
 
-@media (width < 1050px) {
+@media (width < 1021px) {
     div {
         flex-direction: column;
 
